@@ -3,12 +3,12 @@ import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyA_vFM7IznGG9vRYpLSiW83lFGYgdaa2RU",
-  authDomain: "tarefasmais-259fb.firebaseapp.com",
-  projectId: "tarefasmais-259fb",
-  storageBucket: "tarefasmais-259fb.firebasestorage.app",
-  messagingSenderId: "974423739116",
-  appId: "1:974423739116:web:0c290419e8611da93533c9"
+  apiKey: process.env.FIREBASE_API_KEY,
+  authDomain: "seu-projeto.firebaseapp.com",
+  projectId: "seu-projeto",
+  storageBucket: "seu-projeto.appspot.com",
+  messagingSenderId: "123456789",
+  appId: "1:123456789:web:abcdef"
 };
 
 // Initialize Firebase
